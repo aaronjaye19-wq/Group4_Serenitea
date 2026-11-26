@@ -1,0 +1,356 @@
+
+.auth-main {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 20px;
+  background: radial-gradient(ellipse at 50% 0%, #f5ecd7 0, transparent 55%),
+    var(--bg);
+}
+
+.auth-card {
+  width: min(100%, 480px);
+  padding: clamp(28px, 6vw, 48px);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.auth-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--caramel);
+  margin-bottom: 8px;
+}
+
+.auth-card h1 {
+  font-size: clamp(25px, 5vw, 32px);
+  line-height: 1.2;
+  color: var(--brown-dark);
+  margin-bottom: 10px;
+}
+
+.auth-intro {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+}
+
+.auth-card .alert ul {
+  padding-left: 20px;
+}
+
+.auth-card .alert li + li {
+  margin-top: 4px;
+}
+
+.auth-card .form-group {
+  margin-bottom: 18px;
+}
+
+.auth-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.auth-label-row a,
+.auth-check a,
+.auth-switch a {
+  color: var(--brown);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.auth-label-row a {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field .form-control {
+  padding-right: 64px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  color: var(--brown);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.password-toggle:focus-visible,
+.auth-card a:focus-visible,
+.auth-card button:focus-visible,
+.auth-card input:focus-visible {
+  outline: 3px solid #c9965c;
+  outline-offset: 2px;
+}
+
+.auth-hint {
+  display: block;
+  color: var(--text-muted);
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.auth-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--text-muted);
+  font-size: 12px;
+  margin: 4px 0 22px;
+}
+
+.auth-check input {
+  accent-color: var(--brown);
+  width: 16px;
+  height: 16px;
+  flex: none;
+  margin-top: 2px;
+}
+
+.auth-submit {
+  min-height: 48px;
+}
+
+.auth-submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.auth-switch {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 13px;
+  margin: 24px 0 0;
+}
+
+body:has(.register-card) {
+  height: 100vh;
+  height: 100svh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+body:has(.register-card) .site-header {
+  flex: 0 0 64px;
+}
+
+.auth-main:has(.register-card) {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: clamp(8px, 2vh, 18px) 20px;
+}
+
+.register-card {
+  width: min(100%, 760px);
+  padding: clamp(18px, 3vh, 30px) clamp(20px, 4vw, 38px);
+}
+
+.register-card .auth-eyebrow {
+  margin-bottom: 4px;
+  font-size: 10px;
+}
+
+.register-card h1 {
+  margin-bottom: 4px;
+  font-size: clamp(23px, 3vw, 29px);
+}
+
+.register-card .auth-intro {
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.register-card form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 18px;
+  align-items: start;
+}
+
+.register-card .form-group {
+  min-width: 0;
+  margin-bottom: 10px;
+}
+
+.register-card .form-label {
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+
+.register-card .form-control {
+  min-height: 42px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  font-size: 13px;
+}
+
+.register-card .auth-hint {
+  margin-top: 3px;
+  font-size: 10px;
+  line-height: 1.35;
+}
+
+.register-card .auth-check,
+.register-card .auth-submit {
+  grid-column: 1 / -1;
+}
+
+.register-card .auth-check {
+  margin: 3px 0 12px;
+  font-size: 11px;
+}
+
+.register-card .auth-submit {
+  min-height: 44px;
+}
+
+.register-card .auth-switch {
+  margin-top: 12px;
+  font-size: 12px;
+}
+
+.register-card .alert {
+  margin-bottom: 12px;
+  padding: 9px 12px;
+  font-size: 12px;
+}
+
+@media (max-width: 560px) {
+  .auth-main:has(.register-card) {
+    padding: 12px 14px;
+  }
+
+  .register-card {
+    padding: 18px 18px;
+  }
+
+  .register-card form {
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 0;
+  }
+
+}
+
+@media (max-height: 680px) {
+  .auth-main:has(.register-card) {
+    align-items: flex-start;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  .register-card {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .register-card .auth-intro {
+    margin-bottom: 8px;
+  }
+
+  .register-card .form-group {
+    margin-bottom: 5px;
+  }
+
+  .register-card .form-control {
+    min-height: 38px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  .register-card .auth-check {
+    margin-bottom: 8px;
+  }
+
+  .register-card .auth-switch {
+    margin-top: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-main:not(:has(.register-card)) {
+    padding: 32px 16px;
+  }
+
+  .auth-card:not(.register-card) {
+    padding: 28px 22px;
+  }
+}
+
+/* Password reset code */
+.code-input { text-align: center; font-size: 26px !important; font-weight: 700; letter-spacing: .5em; padding-left: .5em !important; }
+.dev-code-note { display: flex; flex-direction: column; gap: 6px; }
+.dev-code-note .dev-code { display: inline-block; font-size: 26px; font-weight: 700; letter-spacing: .3em; color: var(--brown); }
+.dev-code-note small { opacity: .8; }
+
+.link-button { border: 0; background: none; padding: 0; color: var(--brown); font: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.resend-form .auth-switch { margin-top: 14px; }
+.verify-card .auth-intro strong { color: var(--brown-dark); }
+
+/* ── No-scroll auth pages (reset password, verify email) ───────────
+   Fit one screen on tablets/desktops; phones (<= 640px) scroll normally. */
+@media (min-width: 641px) {
+  body:has(.auth-fit) { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
+  body:has(.auth-fit) .site-header { flex: 0 0 auto; }
+  .auth-main:has(.auth-fit) { flex: 1 1 auto; min-height: 0; padding: clamp(8px, 2vh, 20px) 20px; }
+  .auth-fit { padding: clamp(16px, 3vh, 30px) clamp(22px, 4vw, 38px); max-height: 100%; }
+  .auth-fit .auth-eyebrow { margin-bottom: 4px; font-size: 10px; }
+  .auth-fit h1 { margin-bottom: 4px; font-size: clamp(22px, 3vw, 28px); }
+  .auth-fit .auth-intro { margin-bottom: 12px; font-size: 13px; line-height: 1.45; }
+  .auth-fit .alert { margin-bottom: 10px; padding: 8px 14px; font-size: 13px; }
+  .auth-fit .form-group { margin-bottom: 10px; }
+  .auth-fit .form-label { margin-bottom: 4px; font-size: 12px; }
+  .auth-fit .form-control { min-height: 40px; padding-top: 7px; padding-bottom: 7px; }
+  .auth-fit .code-input { font-size: 22px !important; min-height: 46px; }
+  .auth-fit .auth-submit { min-height: 44px; }
+  .auth-fit .auth-switch { margin-top: 10px; font-size: 12.5px; }
+  .auth-fit .dev-code-note .dev-code { font-size: 20px; }
+
+  /* Reset password: two columns (email | code, new | confirm) */
+  .reset-card { width: min(100%, 720px); }
+  .reset-card form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; align-items: start; }
+  .reset-card form > .auth-submit { grid-column: 1 / -1; margin-top: 2px; }
+  .reset-card.reset-link-mode { width: min(100%, 480px); }
+  .reset-card.reset-link-mode form { grid-template-columns: 1fr; }
+  .reset-card .auth-hint { display: none; }
+}
+@media (min-width: 641px) and (max-height: 640px) {
+  .auth-fit .auth-intro { display: none; }
+  .auth-fit .alert small { display: none; }
+  .auth-fit .form-control { min-height: 36px; }
+  .auth-fit .form-group { margin-bottom: 6px; }
+  .auth-fit .auth-switch { margin-top: 6px; }
+}
+
+/* Show password checkbox */
+.auth-check.show-password { align-items: center; width: fit-content; margin: 2px 0 14px; font-size: 13px; font-weight: 500; cursor: pointer; user-select: none; }
+.auth-check.show-password input { cursor: pointer; }
+.register-card form > .show-password,
+.reset-card form > .show-password { grid-column: 1 / -1; margin: 0 0 8px; }
+.auth-fit .show-password { margin-bottom: 8px; }
+
+/* Remove the browser's built-in "eye" reveal button (Edge/IE) so only the Show password checkbox controls visibility */
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear,
+input[type="text"][data-password-input]::-ms-reveal,
+input[type="text"][data-password-input]::-ms-clear { display: none !important; width: 0; height: 0; }
+input[data-password-input]::-webkit-credentials-auto-fill-button { visibility: hidden; display: none !important; pointer-events: none; position: absolute; right: 0; }

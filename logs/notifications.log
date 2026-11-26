@@ -1,0 +1,7 @@
+[2026-11-27 00:20:22] Order ST-570B23FBB2 out-for-delivery | email FAILED: SMTP login failed. For Gmail use an App Password. (SMTP error after "c21xaiB1ZXN5IGlycnIgbXN6dA==": 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials a92af1059eb24-1b55ff0e4e6sm44606075c88.11 - gsmtp)
+[2026-11-27 00:21:35] Order ST-570B23FBB2 order-received email FAILED: SMTP login failed. For Gmail use an App Password. (SMTP error after "c21xaiB1ZXN5IGlycnIgbXN6dA==": 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 5a478bee46e88-386992b404bsm53158473eec.1 - gsmtp)
+[2026-11-27 00:23:26] Order ST-570B23FBB2 order-received email sent to aaronjaye19@gmail.com
+[2026-11-27 00:24:26] Order ST-07B2011B8E out-for-delivery | email sent to aaronjaye19@gmail.com
+[2026-11-27 00:25:28] Order ST-07B2011B8E order-received email sent to aaronjaye19@gmail.com
